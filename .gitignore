@@ -1,0 +1,10 @@
+# Saved answers from the services hold abstracts. They stay out of the repository.
+private/
+private_cache/
+
+# Keys
+.env
+.env.*
+
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+{
+ "note": "Papers to find in Test A. Only score.py opens this file, and only after the search is closed. 'found through' is the paper that led to it in the known trail.",
+ "papers": {
+  "36434499": {"name": "Mao 2022", "found through": 34035278},
+  "28584094": {"name": "Hamey 2017", "found through": 36755098},
+  "35030198": {"name": "Handzlik 2022", "found through": 28584094},
+  "22034917": {"name": "Szederkényi 2011", "found through": 36434499},
+  "37992051": {"name": "Araujo 2023", "found through": 36434499},
+  "41006334": {"name": "Chevalier 2025", "found through": 35030198},
+  "25416748": {"name": "Chen 2015", "found through": 35030198},
+  "29717141": {"name": "Araujo 2018", "found through": 37992051}
+ }
+}
