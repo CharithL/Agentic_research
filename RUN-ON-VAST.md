@@ -1,6 +1,6 @@
 # Run the repeat of Test A on Vast.ai
 
-It takes about 2 to 3 hours and costs about US$3 to 4 (Claude's estimate). You start it with one command. The rules of the test are in [Test-A-Repeat-Plan.md](Test-A-Repeat-Plan.md).
+It takes about 2 to 3 hours and costs about US$2 to 4 (Claude's estimate). You start it with one command. The rules of the test are in [Test-A-Repeat-Plan.md](Test-A-Repeat-Plan.md).
 
 ## 1. Check the question card
 
@@ -8,17 +8,10 @@ Read the five parts in [the plan](Test-A-Repeat-Plan.md#the-question-card). If o
 
 ## 2. Rent the machine
 
-1. Add credit on Vast.ai. The smallest payment is US$5. US$10 is safer, because the machine stops when the credit runs out.
-2. On the search page, choose the template **PyTorch (Vast)** and set the disk to **120 GB**. The disk can't be made larger later.
-3. Pick an offer with all of these, and press **Rent**:
-
-| What | Value |
-|---|---|
-| GPU | One A100 with 80 GB: A100X, A100 PCIE or A100 SXM4 |
-| Max CUDA | 13.0 or higher |
-| Memory (RAM) | 64 GB or more |
-| Reliability | 99% or higher |
-| Download price | US$5 per TB or less. The test downloads about 71 GB |
+1. Sign in to Vast.ai and add credit. The smallest payment is US$5. US$10 is safer, because the machine stops when the credit runs out.
+2. Open [this search](https://cloud.vast.ai/create/?creator_id=62897&name=PyTorch%20%28Vast%29&gpuModelNames=a100X%2Ca100Pcie%2Ca100Sxm4&offerGpuNumMax=1&offerGpuNumMin=1&gpuRamMin=72000&machineReliabilityMin=0.99&priceInstanceTerabyteDownloadMax=5). The right template, **PyTorch (Vast)**, is already chosen. The list shows only single A100s with 80 GB, a reliability of 99% or more, and downloads for US$5 per TB or less.
+3. **Type 120 into "Container Size" and press Tab.** The page starts with 16 GB, which is too small. The disk can't be made larger later.
+4. Press **RENT** on the cheapest offer that has "Max CUDA" 13.0 or higher and at least 64 GB of RAM. On 24 December that one cost US$0.90 an hour.
 
 ## 3. Start the test
 

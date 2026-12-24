@@ -115,8 +115,8 @@ The first searches, reading full texts, stopping early and Claude's final check 
 It runs on one rented 80 GB A100 on Vast.ai (Charith's choice). He signs in, pays, starts it and deletes the machine himself.
 
 - **Time:** about 2 to 3 hours in all (Claude's estimate). Each model answers about 17,000 questions, if the lists are as long as last time.
-- **Money:** about US$2.80 to 4.10, with the offer in Luxembourg seen on 24 December: US$1.24 an hour with 120 GB of disk, and US$4 per TB of downloads.
-- **Downloads:** about 71 GB. Some offers charge US$40 per TB, so the download price matters.
+- **Money:** about US$2 to 4 (Claude's estimate). On 24 December, the cheapest 80 GB A100 with 120 GB of disk cost between US$0.90 and 1.24 an hour, depending on the time of day.
+- **Downloads:** about 71 GB. That is included, at US$5 per TB or less. Some offers charge US$40 per TB, so the download price matters.
 - **Privacy:** no key and no account is used on the machine. The question card is public in this repository. The log is made on the machine, and Charith downloads it at the end.
 
 This is a change from design 0.4, where the log would stay on Charith's computer. That rule is for real runs with unpublished ideas. This test has nothing private in it (Claude's choice).

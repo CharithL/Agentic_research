@@ -129,11 +129,11 @@ One file keeps every search, paper, answer and decision. Every request is marked
 | Searches, log and report | The rented machine. You download them at the end | Your computer |
 | Reading | A rented 80 GB A100 on Vast.ai | The same |
 | Model | Decider, original, about 54 GB [10]. PaSa's Selector as the comparison, 15.2 GB [11] | The one that passes the test |
-| Cost | About US$2.80 to 4.10 | About US$2 to 3 a question |
+| Cost | About US$2 to 4 | About US$2 to 3 a question |
 
 - Charith's choice, 24 December: Vast.ai for the test and for real runs.
 - Source: Decider needs about 49 GB of GPU memory plus room to work [10], so a 48 GB GPU is too small.
-- Source: an 80 GB A100 cost US$1.24 an hour, with 120 GB of disk, on Vast.ai's search page on 24 December 2026.
+- Source: on Vast.ai's search page on 24 December 2026, the cheapest 80 GB A100 with 120 GB of disk cost between US$0.90 and 1.24 an hour, depending on the time of day.
 - Claude's estimate: 1.5 to 2 hours a question. That is about 3,500 papers, as in Test A, read for 3 to 5 parts. The repeat of Test A measures the true speed.
 
 **Rules for the rented GPU in real runs (New)**
