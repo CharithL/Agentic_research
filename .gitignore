@@ -2,6 +2,17 @@
 private/
 private_cache/
 
+# Models, programs and progress files on the rented machine
+models/
+.venv/
+.tools/
+.cache/
+run.log
+run-earlier.log
+run.pid
+results_repeat/
+results_repeat.zip
+
 # Keys
 .env
 .env.*

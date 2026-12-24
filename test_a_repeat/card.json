@@ -1,0 +1,14 @@
+{
+ "note": "The question card for the repeat of Test A. A fresh copy of Claude wrote the parts on 24 December 2026. It was given only the question below and the instruction in Test-A-Repeat-Plan.md. It was told nothing about the papers to find, and it opened and searched nothing.",
+ "question": [
+  "Developmental biology. Has anyone learned a rule from normal development alone and tested it on an unseen perturbation? A model calibrated using those perturbations is a different result.",
+  "Mathematics and system identification. Has another field already established when two explanations are indistinguishable from the available observations? Look for equivalent formulations and differences in assumptions."
+ ],
+ "parts": [
+  "Give me papers that fit a mathematical or machine-learning model of how gene activity or cell types change as an embryo or tissue forms, using only normal, unaltered samples, and then test it on real experiments where a gene was switched off, a drug was added or cells were removed, none of which were used to fit, adjust or choose the model.",
+  "Give me papers that learn from data a mathematical rule for how cells move, divide or arrange themselves as an embryo or organ takes shape, using only normal, unaltered samples, and then test it on real experiments where a gene was switched off, a drug was added or cells were removed, none of which were used to fit, adjust or choose the rule.",
+  "Give me papers that prove the conditions under which two different mathematical models of a system that changes over time, or one model with two different sets of parameter values, cannot be told apart from the inputs applied to the system and the outputs measured from it, even with perfect data.",
+  "Give me papers that prove the conditions under which data gathered by only watching a system, without deliberately changing anything in it, cannot show which of two cause-and-effect explanations (which variable causes which) is right.",
+  "Give me papers that compare two or more definitions, from engineering, statistics or other fields, of when different mathematical models cannot be told apart from measured data, and say which definitions are equivalent (each implies the other) and which rest on different assumptions, such as noise-free data, known starting conditions or free choice of the inputs applied."
+ ]
+}

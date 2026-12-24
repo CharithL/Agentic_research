@@ -1,0 +1,428 @@
+{
+ "search log sha256": "8e81feb84008d66cbc646bcfedf4dad7692be0e038018bde62826ac1dca6ddba",
+ "meta": {
+  "rules": "0.3",
+  "start papers": "[34035278, 36198796, 36755098]",
+  "started": "2026-12-23T22:47:49Z",
+  "commit": "3d09f0d5e77b704efa153fad01b6e952c9a2eff4",
+  "trail.py sha256": "1e46681e4fa0144c9c9c729f4743a469ff7ee369fd9180c21440edbb5d5b5530",
+  "python": "3.13.18",
+  "system": "Linux",
+  "sqlite": "3.55.0",
+  "finished": "2026-12-23T22:55:02Z",
+  "seconds": "434"
+ },
+ "papers to find": 8,
+ "versions": {
+  "1": {
+   "status": "complete",
+   "problems": "",
+   "listed": 3456,
+   "chosen": 600,
+   "followed": 33,
+   "found": 1,
+   "found in the final top 20": 0,
+   "papers": {
+    "36434499": {
+     "step": "chosen",
+     "first listed": {
+      "round": 1,
+      "through": 34035278,
+      "kind": "similar",
+      "place": 1
+     },
+     "chosen": {
+      "round": 1,
+      "slot": "best"
+     },
+     "best place when choosing": 29,
+     "followed in round": null,
+     "final place": 76
+    },
+    "28584094": {
+     "step": "passed over",
+     "first listed": {
+      "round": 1,
+      "through": 36755098,
+      "kind": "similar",
+      "place": 58
+     },
+     "chosen": null,
+     "best place when choosing": 200,
+     "followed in round": null,
+     "final place": null
+    },
+    "35030198": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "22034917": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "37992051": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "41006334": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "25416748": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "29717141": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    }
+   }
+  },
+  "2": {
+   "status": "complete",
+   "problems": "",
+   "listed": 6557,
+   "chosen": 600,
+   "followed": 33,
+   "found": 1,
+   "found in the final top 20": 1,
+   "papers": {
+    "36434499": {
+     "step": "chosen",
+     "first listed": {
+      "round": 1,
+      "through": 34035278,
+      "kind": "citing",
+      "place": 26
+     },
+     "chosen": {
+      "round": 1,
+      "slot": "best"
+     },
+     "best place when choosing": 12,
+     "followed in round": 2,
+     "final place": 7
+    },
+    "28584094": {
+     "step": "not reached",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "35030198": {
+     "step": "not reached",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "22034917": {
+     "step": "not reached",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "37992051": {
+     "step": "passed over",
+     "first listed": {
+      "round": 3,
+      "through": 19703401,
+      "kind": "citing",
+      "place": 81
+     },
+     "chosen": null,
+     "best place when choosing": 2724,
+     "followed in round": null,
+     "final place": null
+    },
+    "41006334": {
+     "step": "not reached",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "25416748": {
+     "step": "not reached",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "29717141": {
+     "step": "passed over",
+     "first listed": {
+      "round": 3,
+      "through": 19703401,
+      "kind": "citing",
+      "place": 248
+     },
+     "chosen": null,
+     "best place when choosing": 1219,
+     "followed in round": null,
+     "final place": null
+    }
+   }
+  },
+  "3": {
+   "status": "complete",
+   "problems": "",
+   "listed": 9137,
+   "chosen": 600,
+   "followed": 33,
+   "found": 1,
+   "found in the final top 20": 0,
+   "papers": {
+    "36434499": {
+     "step": "chosen",
+     "first listed": {
+      "round": 1,
+      "through": 34035278,
+      "kind": "similar",
+      "place": 1
+     },
+     "chosen": {
+      "round": 1,
+      "slot": "best"
+     },
+     "best place when choosing": 69,
+     "followed in round": null,
+     "final place": 117
+    },
+    "28584094": {
+     "step": "passed over",
+     "first listed": {
+      "round": 1,
+      "through": 36755098,
+      "kind": "similar",
+      "place": 58
+     },
+     "chosen": null,
+     "best place when choosing": 665,
+     "followed in round": null,
+     "final place": null
+    },
+    "35030198": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "22034917": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "37992051": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "41006334": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "25416748": {
+     "step": "passed over",
+     "first listed": {
+      "round": 3,
+      "through": 42119563,
+      "kind": "similar",
+      "place": 42
+     },
+     "chosen": null,
+     "best place when choosing": 1365,
+     "followed in round": null,
+     "final place": null
+    },
+    "29717141": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    }
+   }
+  },
+  "4": {
+   "status": "complete",
+   "problems": "",
+   "listed": 8847,
+   "chosen": 600,
+   "followed": 33,
+   "found": 1,
+   "found in the final top 20": 0,
+   "papers": {
+    "36434499": {
+     "step": "chosen",
+     "first listed": {
+      "round": 1,
+      "through": 34035278,
+      "kind": "similar",
+      "place": 1
+     },
+     "chosen": {
+      "round": 1,
+      "slot": "best"
+     },
+     "best place when choosing": 69,
+     "followed in round": null,
+     "final place": 108
+    },
+    "28584094": {
+     "step": "passed over",
+     "first listed": {
+      "round": 1,
+      "through": 36755098,
+      "kind": "similar",
+      "place": 58
+     },
+     "chosen": null,
+     "best place when choosing": 404,
+     "followed in round": null,
+     "final place": null
+    },
+    "35030198": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "22034917": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "37992051": {
+     "step": "passed over",
+     "first listed": {
+      "round": 2,
+      "through": 28233824,
+      "kind": "similar",
+      "place": 87
+     },
+     "chosen": null,
+     "best place when choosing": 3546,
+     "followed in round": null,
+     "final place": null
+    },
+    "41006334": {
+     "step": "parent passed over",
+     "first listed": null,
+     "chosen": null,
+     "best place when choosing": null,
+     "followed in round": null,
+     "final place": null
+    },
+    "25416748": {
+     "step": "passed over",
+     "first listed": {
+      "round": 4,
+      "through": 39570626,
+      "kind": "cited",
+      "place": 7
+     },
+     "chosen": null,
+     "best place when choosing": 952,
+     "followed in round": null,
+     "final place": null
+    },
+    "29717141": {
+     "step": "passed over",
+     "first listed": {
+      "round": 2,
+      "through": 28233824,
+      "kind": "similar",
+      "place": 75
+     },
+     "chosen": null,
+     "best place when choosing": 1324,
+     "followed in round": null,
+     "final place": null
+    }
+   }
+  }
+ },
+ "different papers chosen": 1455,
+ "requests": [
+  {
+   "service": "Europe PMC",
+   "status": "complete",
+   "requests": 118,
+   "tries": 118,
+   "seconds": 125.0
+  },
+  {
+   "service": "Europe PMC",
+   "status": "cut at limit",
+   "requests": 8,
+   "tries": 8,
+   "seconds": 49.0
+  },
+  {
+   "service": "Europe PMC",
+   "status": "empty",
+   "requests": 6,
+   "tries": 6,
+   "seconds": 2.0
+  },
+  {
+   "service": "PubMed",
+   "status": "complete",
+   "requests": 160,
+   "tries": 160,
+   "seconds": 253.0
+  }
+ ],
+ "result": "FAIL",
+ "next step": "Both versions missed the mark, mostly because papers were listed but passed over. Word matching picks the wrong papers. Next step: repeat the test with the small model choosing."
+}

@@ -1,0 +1,17 @@
+{
+ "note": "The set-up check. Each model reads these 10 papers about bat echolocation twice: once with a request that fits all of them, once with one that fits none. At least 18 of the 20 answers must be right. The speed is measured on papers similar to the first one.",
+ "papers": [
+  27502900,
+  25429017,
+  32718437,
+  15306318,
+  29950451,
+  18725624,
+  27157002,
+  26702045,
+  28973851,
+  30322982
+ ],
+ "fits": "Give me papers that study the echolocation calls of bats.",
+ "does not fit": "Give me papers that study how dairy cows digest grass."
+}
